@@ -1,0 +1,10 @@
+# Built by Maven
+target/
+
+# Secrets
+secret.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
